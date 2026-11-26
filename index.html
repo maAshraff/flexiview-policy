@@ -1,89 +1,55 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy - FlexiView</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <style>
-        body {
-            font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy - FlexiView Mobile & Responsive Simulator</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; max-width: 760px; margin: 40px auto; padding: 0 20px; color: #1f2937; }
+    h1 { color: #111827; border-bottom: 2px solid #e5e7eb; padding-bottom: 12px; }
+    h2 { color: #1f2937; margin-top: 28px; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    code { background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-family: monospace; font-size: 0.9em; }
+    .badge { display: inline-block; background: #e0f2fe; color: #0284c7; padding: 4px 12px; border-radius: 9999px; font-weight: 600; font-size: 0.85em; margin-bottom: 12px; }
+    footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid #e5e7eb; font-size: 0.9em; color: #6b7280; }
+  </style>
 </head>
-<body class="bg-[#0A0A0A] text-[#EDEDED] min-h-screen antialiased selection:bg-[#5E6AD2]/30 selection:text-white">
-    <div class="max-w-3xl mx-auto px-6 py-16 md:py-24">
-        <!-- Header -->
-        <header class="mb-12 border-b border-zinc-800/80 pb-8">
-            <div class="flex items-center gap-2.5 mb-4">
-                <span class="inline-block w-3.5 h-3.5 bg-[#5E6AD2] rounded-full animate-pulse shadow-[0_0_12px_rgba(94,106,210,0.5)]"></span>
-                <span class="text-xs font-mono tracking-widest text-[#5E6AD2] uppercase font-bold">Privacy Policy</span>
-            </div>
-            <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight text-white mb-3">FlexiView</h1>
-            <p class="text-sm font-mono text-[#A1A1AA] mb-1">Responsive Mobile Simulator Chrome Extension</p>
-            <p class="text-xs text-zinc-500">Effective Date: November 8, 2026</p>
-        </header>
+<body>
+  <div class="badge">Privacy First • Zero Telemetry</div>
+  <h1>Privacy Policy for FlexiView – Mobile & Responsive Simulator</h1>
+  <p><strong>Last updated:</strong> November 26, 2026</p>
 
-        <!-- Main Content -->
-        <main class="space-y-10 text-zinc-300 leading-relaxed">
-            
-            <section>
-                <h2 class="text-2xl font-bold text-white mb-4">1. Introduction</h2>
-                <p>Welcome to FlexiView. We built this tool to provide frontend developers with a fast, reliable, and completely client-side responsive mobile testing environment. Because we are developers ourselves, we respect your privacy. <strong>FlexiView does not track your browsing history, does not collect personal data, and does not require an account.</strong></p>
-            </section>
+  <p>FlexiView ("we", "our", or "the extension") is a Chrome browser extension built for web developers, designers, and testers to simulate responsive mobile viewports directly in their active browser tab. We are committed to transparency and protecting your privacy.</p>
 
-            <section>
-                <h2 class="text-2xl font-bold text-white mb-4">2. Core Architecture & Data Privacy</h2>
-                <p class="mb-4">FlexiView operates 100% locally within your Chrome browser. When you use the simulator, the websites you test and the data you generate (like screenshots or custom device dimensions) remain entirely on your local machine.</p>
-                <ul class="list-disc pl-5 space-y-2 text-zinc-400">
-                    <li>We do not proxy your web traffic through external servers.</li>
-                    <li>We do not use analytics trackers (like Google Analytics) inside the extension.</li>
-                    <li>We do not have access to your local storage, cookies, or the DOM of the sites you test.</li>
-                </ul>
-            </section>
+  <h2>1. Zero Data Collection</h2>
+  <p>FlexiView operates <strong>100% client-side</strong> within your browser:</p>
+  <ul>
+    <li>We <strong>do not</strong> collect, transmit, sell, or store any personal data.</li>
+    <li>We <strong>do not</strong> track your web browsing history, search history, IP address, or URLs.</li>
+    <li>We <strong>do not</strong> use cookies, analytics beacons, external telemetry, or remote advertising scripts.</li>
+    <li>We <strong>do not</strong> capture, transmit, or store keystrokes, passwords, or website contents.</li>
+  </ul>
 
-            <section>
-                <h2 class="text-2xl font-bold text-white mb-4">3. Chrome Permissions Justification</h2>
-                <p class="mb-4">To function properly, FlexiView requires the following Chrome Web Store permissions. Here is exactly why we need them:</p>
-                <div class="space-y-4">
-                    <div class="bg-[#141414] border border-zinc-800 p-5 rounded-lg">
-                        <h3 class="text-white font-mono text-sm font-bold mb-1">declarativeNetRequest</h3>
-                        <p class="text-sm text-zinc-400">Required to dynamically remove <code class="text-zinc-300">X-Frame-Options</code> and <code class="text-zinc-300">Content-Security-Policy</code> headers locally. This allows you to test external websites inside our simulator iframes. These rules are only active when the FlexiView tab is open.</p>
-                    </div>
-                    <div class="bg-[#141414] border border-zinc-800 p-5 rounded-lg">
-                        <h3 class="text-white font-mono text-sm font-bold mb-1">storage</h3>
-                        <p class="text-sm text-zinc-400">Required to save your preferred device configurations (e.g., active devices, zoom level, custom dimensions) locally via <code class="text-zinc-300">chrome.storage.local</code> so they persist between sessions.</p>
-                    </div>
-                    <div class="bg-[#141414] border border-zinc-800 p-5 rounded-lg">
-                        <h3 class="text-white font-mono text-sm font-bold mb-1">scripting & tabs</h3>
-                        <p class="text-sm text-zinc-400">Required to inject our local event-synchronization script into the iframes. This is what allows scrolling, clicking, and typing to mirror across multiple devices with zero latency.</p>
-                    </div>
-                </div>
-            </section>
+  <h2>2. Permissions Used & Purpose</h2>
+  <p>FlexiView requests only the minimum essential permissions needed for its single purpose:</p>
+  <ul>
+    <li><code>activeTab</code>: Used only when you click the extension icon to toggle the mobile simulator overlay on your current tab, and to capture high-resolution device mockup screenshots via <code>chrome.tabs.captureVisibleTab</code> when you click the screenshot export button.</li>
+    <li><code>scripting</code>: Used to inject the simulator interface into the active tab via an isolated Shadow DOM container upon user activation, and to unmount it cleanly when closed.</li>
+    <li><code>storage</code>: Used exclusively through <code>chrome.storage.local</code> on your local machine to remember your simulator settings (e.g. chosen active device, favorite presets, custom screen dimensions, and dark/light canvas background). This data never leaves your device.</li>
+  </ul>
 
-            <section>
-                <h2 class="text-2xl font-bold text-[#5E6AD2] mb-4 flex items-center gap-2">
-                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
-                    4. Monetization & Mellowtel
-                </h2>
-                <p class="mb-4">FlexiView is 100% free. To keep the project sustainable without injecting ads or paywalls, we have integrated the <strong>Mellowtel</strong> open-source library.</p>
-                <p class="mb-4">Mellowtel allows you to voluntarily share a small fraction of your unused internet bandwidth to help trusted AI companies route traffic. This is strictly an <strong>opt-in</strong> feature.</p>
-                <ul class="list-disc pl-5 space-y-2 text-zinc-400">
-                    <li>If you choose to opt-in via our onboarding modal, Mellowtel will route background traffic through your IP.</li>
-                    <li>If you decline, you can continue using FlexiView entirely for free without any bandwidth sharing.</li>
-                    <li><strong>Mellowtel does NOT have access to your personal data, browsing history, or the websites you test in FlexiView.</strong></li>
-                    <li>You can revoke your consent and opt-out at any time from the FlexiView settings panel.</li>
-                </ul>
-            </section>
+  <h2>3. Third-Party Sharing</h2>
+  <p>FlexiView has no remote backend or tracking servers. We do not sell, rent, trade, or transfer any user data to third parties under any circumstances.</p>
 
-            <section>
-                <h2 class="text-2xl font-bold text-white mb-4">5. Contact & Open Source</h2>
-                <p>If you have any questions about this Privacy Policy, or if you want to inspect our data practices, please reach out to us or view our source code (if applicable).</p>
-                <p class="mt-4">
-                    <a href="mailto:support@flexiview.io" class="text-[#5E6AD2] hover:text-white transition-colors underline decoration-[#5E6AD2]/30 underline-offset-4">support@flexiview.io</a>
-                </p>
-            </section>
-        </main>
-    </div>
+  <h2>4. Children's Privacy</h2>
+  <p>FlexiView does not knowingly collect any information from children or any individuals.</p>
+
+  <h2>5. Contact Us</h2>
+  <p>If you have any questions or feedback regarding this Privacy Policy, please contact the developer at: <strong>maahsraf@gmail.com</strong></p>
+
+  <footer>
+    &copy; 2026 FlexiView. All rights reserved.
+  </footer>
 </body>
 </html>
